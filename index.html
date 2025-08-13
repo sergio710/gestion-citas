@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma de Citas Médicas</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Importar Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="top-bar">
+            <!-- Hora en la esquina superior izquierda -->
+            <span class="time">9:41</span>
+            
+            <!-- Iconos de estado (señal, Wi-Fi, batería) -->
+            <div class="status-icons">
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-wifi"></i>
+                <i class="fas fa-battery-full"></i>
+            </div>
+        </div>
+        <div class="header-content">
+            <!-- Icono de usuario al lado del título -->
+            <i class="fas fa-user user-icon"></i>
+            <h1 class="centered-title">Encuentra tu doctor</h1>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Busca doctores, etc..." id="search-input">
+            <button><i class="fas fa-search search-icon"></i></button>
+        </div>
+    </header>
+
+    <!-- Secciones principales -->
+    <main>
+        <!-- Opciones principales -->
+        <section class="options">
+            <div class="option-card" onclick="window.location.href='request-appointment.html'">
+                <i class="fas fa-user icon"></i>
+                <h2>Solicitar cita</h2>
+            </div>
+            <div class="option-card">
+                <i class="fas fa-times-circle icon"></i>
+                <h2>Cancelar cita</h2>
+            </div>
+        </section>
+
+        <!-- Medicamentos -->
+        <section class="medications">
+            <i class="fas fa-pills medication-icon"></i>
+            <h2>Medicamentos</h2>
+        </section>
+
+        <!-- Top Doctores -->
+        <section class="top-doctors">
+            <h2>Top Doctores</h2>
+            <div class="doctor-card">
+                <!-- Icono de usuario en lugar de imagen -->
+                <i class="fas fa-user doctor-avatar"></i>
+                <div class="doctor-info">
+                    <h3>Dr. Jhony</h3>
+                    <p>Pediatra</p>
+                    <div class="rating">
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="doctor-card">
+                <!-- Icono de usuario en lugar de imagen -->
+                <i class="fas fa-user doctor-avatar"></i>
+                <div class="doctor-info">
+                    <h3>Dr. Jenny</h3>
+                    <p>Dental</p>
+                    <div class="rating">
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                        <i class="fas fa-star star"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,200 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    background-color: #fff;
+    padding: 15px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between; /* Alinea elementos al inicio y al final */
+    align-items: center;
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    right: 20px;
+}
+
+.time {
+    font-size: 16px;
+    color: #000;
+    font-weight: 500;
+}
+
+.status-icons {
+    display: flex;
+    gap: 5px;
+}
+
+.status-icons i {
+    font-size: 18px;
+    color: #007bff;
+}
+
+/* Contenedor para el icono de usuario */
+.user-icon-container {
+    position: absolute;
+    top: 50px; /* Aumenta este valor para bajar el icono */
+    right: 20px; /* Posición en la esquina superior derecha */
+    font-size: 24px;
+    color: #007bff;
+}
+
+.user-icon {
+    font-size: 24px;
+    color: #007bff;
+}
+
+header h1 {
+    margin-top: 50px; /* Aumenta el margen para separar el título de los iconos */
+    font-size: 22px;
+    color: #333;
+    text-align: center;
+}
+
+/* Contenido principal */
+main {
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Sección: Información del doctor */
+.doctor-info-section {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.doctor-info-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.doctor-info-header .user-icon {
+    font-size: 24px;
+    color: #007bff;
+}
+
+.doctor-info-section h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #007bff;
+    text-align: center;
+}
+
+.doctor-info-section p {
+    font-size: 15px;
+    color: #555;
+    text-align: justify;
+}
+
+/* Sección: Fechas disponibles */
+.available-dates {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 25px;
+}
+
+.available-dates h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #007bff;
+    text-align: center;
+}
+
+.date-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    justify-items: center;
+}
+
+.date-grid button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.date-grid button:hover {
+    background-color: #0056b3;
+}
+
+/* Sección: Ubicación */
+.location {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.location h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #007bff;
+    text-align: center;
+}
+
+.map-container {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.map-icon {
+    font-size: 50px;
+    color: #007bff;
+}
+
+/* Botón de Confirmar Cita */
+.confirm-button {
+    text-align: center;
+    padding: 10px 0;
+}
+
+.confirm-button button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-weight: bold;
+}
+
+.confirm-button button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
